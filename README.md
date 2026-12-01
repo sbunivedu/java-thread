@@ -426,3 +426,7 @@ After completing all seven parts, answer the following questions in your own wor
 7. Imagine you are developing a program that allows multiple users to access the same database. What problems could occur if multiple users attempt to read and modify the same information simultaneously? How might the concepts from this lab help you design a reliable solution?
 
 **Final takeaway:** Multiple threads can improve responsiveness and allow programs to perform concurrent tasks. However, when threads share data, the programmer must carefully coordinate their interactions to ensure that the program behaves correctly and consistently.
+
+## Submission
+
+Please add a `result.txt` file with your answers to the questions.
